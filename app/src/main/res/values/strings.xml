@@ -1,5 +1,5 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="app_name">XMFunSDKDemo</string>
+    <string name="app_name">FunSDKDemo</string>
     <string name="app_welcome">Welcome to Demo for FunSDK!\n©2025, Powered by JFTECH.</string>
     <string name="set_user">User</string>
     <string name="set_dev">Device</string>
@@ -369,7 +369,7 @@
     <string name="dev_type_carmate"> car companion</string>
     <string name="dev_type_bigeye"> Big eyes driving recorder </string>
     <string name="dev_type_smalleye"> small raindrops</string>
-    <string name="dev_type_boutiquerotot"> Xiongmai shaking his head machine</string>
+    <string name="dev_type_boutiquerotot"> Shaking head machine</string>
     <string name="dev_type_sportcamera"> sports camera</string>
     <string name="dev_type_smallraindrops_fisheye"> fisheye small raindrops</string>
     <string name="dev_type_lamp_fisheye"> fisheye bulb/panoramic smart bulb</string>
@@ -810,7 +810,7 @@
     <string name="setting_all_day_video">24H Recording</string>
     <string name="record_alarm">Alarm Recording</string>
     <string name="manual_alarm">Manual Alert</string>
-    <string name="not_login_dev_list_tips">Not logged in using AccountManager (including XMAccountManager account login or LocalAccountManager local temporary login), only temporary caching of device information is possible. After restarting the application, device information cannot be retrieved</string>
+    <string name="not_login_dev_list_tips">Not logged in using AccountManager (including AccountManager account login or LocalAccountManager local temporary login), only temporary caching of device information is possible. After restarting the application, device information cannot be retrieved</string>
     <string name="is_modify_osd">"Would you like to synchronize device preview watermark information?"</string>
     <string name="modify_dev_name_osd">Modify Device Watermark</string>
     <string name="alarm_by_voice_light">Strobe Light and Audio Alarm</string>

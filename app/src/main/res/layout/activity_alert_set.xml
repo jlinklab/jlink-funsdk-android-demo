@@ -17,14 +17,14 @@
 
         <fragment
             android:id="@+id/fragment_alert_set_preview"
-            android:name="demo.xm.com.xmfunsdkdemo.ui.device.config.intelligentvigilance.alert.view.AlertSetPreviewFragment"
+            android:name="demo.com.funsdkdemo.ui.device.config.intelligentvigilance.alert.view.AlertSetPreviewFragment"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:layout_weight="1" />
 
         <fragment
             android:id="@+id/fragment_alert_set_function"
-            android:name="demo.xm.com.xmfunsdkdemo.ui.device.config.intelligentvigilance.alert.view.AlertSetFunctionFragment"
+            android:name="demo.com.funsdkdemo.ui.device.config.intelligentvigilance.alert.view.AlertSetFunctionFragment"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:layout_weight="1" />

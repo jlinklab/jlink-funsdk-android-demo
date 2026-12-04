@@ -85,7 +85,7 @@
 
         <provider
             android:name="androidx.core.content.FileProvider"
-            android:authorities="demo.xm.com.xmfunsdkdemo.fileprovider"
+            android:authorities="demo.com.funsdkdemo.fileprovider"
             android:exported="false"
             android:grantUriPermissions="true">
             <meta-data
@@ -289,7 +289,7 @@
             android:stopWithTask="false" />
 
         <activity
-            android:name="demo.xm.com.xmfunsdkdemo.ui.device.config.simpleconfig.view.ConfigNameSelActivity"
+            android:name="demo.com.funsdkdemo.ui.device.config.simpleconfig.view.ConfigNameSelActivity"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustPan|stateHidden" />
         <activity
@@ -361,7 +361,7 @@
             android:screenOrientation="portrait" />
 
         <activity
-            android:name="demo.xm.com.xmfunsdkdemo.ui.device.config.devability.DevAbilityActivity"
+            android:name="demo.com.funsdkdemo.ui.device.config.devability.DevAbilityActivity"
             android:screenOrientation="portrait" />
         <activity
             android:name=".ui.device.config.detecttrack.DetectTrackActivity"
@@ -377,28 +377,28 @@
             android:name="com.manager.device.idr.IDRSleepService$InnerService"
             android:screenOrientation="portrait" />
 
-        <activity android:name="demo.xm.com.xmfunsdkdemo.ui.device.aov.view.AOVWorkingModeActivity"
+        <activity android:name="demo.com.funsdkdemo.ui.device.aov.view.AOVWorkingModeActivity"
             android:screenOrientation="portrait"/>
-        <activity android:name="demo.xm.com.xmfunsdkdemo.ui.device.aov.view.AOVBlackLightSettingActivity"
+        <activity android:name="demo.com.funsdkdemo.ui.device.aov.view.AOVBlackLightSettingActivity"
             android:theme="@style/NumberPickerAppTheme"
             android:screenOrientation="portrait" />
-        <activity android:name="demo.xm.com.xmfunsdkdemo.ui.device.aov.view.AOVDoubleLightSettingActivity"
+        <activity android:name="demo.com.funsdkdemo.ui.device.aov.view.AOVDoubleLightSettingActivity"
             android:screenOrientation="portrait" />
-<!--        <activity android:name="demo.xm.com.xmfunsdkdemo.ui.device.aov.view.AOVIntelligentAlarmActivity"-->
+<!--        <activity android:name="demo.com.funsdkdemo.ui.device.aov.view.AOVIntelligentAlarmActivity"-->
 <!--            android:screenOrientation="portrait" />-->
-<!--        <activity android:name="demo.xm.com.xmfunsdkdemo.ui.device.aov.view.AOVIntelligentDetectActivity"-->
+<!--        <activity android:name="demo.com.funsdkdemo.ui.device.aov.view.AOVIntelligentDetectActivity"-->
 <!--            android:screenOrientation="portrait" />-->
-        <activity android:name="demo.xm.com.xmfunsdkdemo.ui.device.aov.view.SetFPSActivity"
+        <activity android:name="demo.com.funsdkdemo.ui.device.aov.view.SetFPSActivity"
             android:screenOrientation="portrait"/>
-        <activity android:name="demo.xm.com.xmfunsdkdemo.ui.device.aov.view.AovBatteryManagerActivity"
+        <activity android:name="demo.com.funsdkdemo.ui.device.aov.view.AovBatteryManagerActivity"
             android:screenOrientation="portrait"/>
 
-        <activity android:name="demo.xm.com.xmfunsdkdemo.ui.device.aov.view.AovSettingActivity"
+        <activity android:name="demo.com.funsdkdemo.ui.device.aov.view.AovSettingActivity"
             android:screenOrientation="portrait"/>
 
 
         <activity
-            android:name="demo.xm.com.xmfunsdkdemo.ui.feedback.customservice.view.CustomServiceWebViewActivity"
+            android:name="demo.com.funsdkdemo.ui.feedback.customservice.view.CustomServiceWebViewActivity"
             android:configChanges="orientation|screenSize|smallestScreenSize|keyboard|keyboardHidden|navigation"
             android:screenOrientation="portrait" />
         <activity android:name=".ui.device.retrievepassword.view.RetrievePasswordActivity"
@@ -407,11 +407,11 @@
             android:screenOrientation="portrait" />
 
         <activity
-            android:name="demo.xm.com.xmfunsdkdemo.ui.device.config.idrnetwork.view.IDRNetworkSwitchActivity"
+            android:name="demo.com.funsdkdemo.ui.device.config.idrnetwork.view.IDRNetworkSwitchActivity"
             android:screenOrientation="portrait" />
 
         <activity
-            android:name="demo.xm.com.xmfunsdkdemo.ui.device.config.networksetting.view.DevWirelessNetWorkSettingActivity"
+            android:name="demo.com.funsdkdemo.ui.device.config.networksetting.view.DevWirelessNetWorkSettingActivity"
             android:screenOrientation="portrait" />
     </application>
 

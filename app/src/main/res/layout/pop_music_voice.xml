@@ -6,7 +6,7 @@
     android:background="@drawable/voice_img_bg"
     android:padding="15dp">
 
-    <demo.xm.com.xmfunsdkdemo.ui.widget.VerticalSeekBar
+    <demo.com.funsdkdemo.ui.widget.VerticalSeekBar
         android:id="@+id/voiceSeek"
         style="@style/SeekBar_Normal2"
         android:layout_width="30dp"

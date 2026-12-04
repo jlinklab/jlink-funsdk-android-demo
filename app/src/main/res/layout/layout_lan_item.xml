@@ -11,7 +11,7 @@
         android:layout_width="60dp"
         android:layout_height="60dp"
         android:layout_marginLeft="2dp"
-        android:background="@mipmap/xmjp_rotot"
+        android:background="@mipmap/dev_rotot"
         android:padding="2dp"
         android:scaleType="fitCenter" />
 

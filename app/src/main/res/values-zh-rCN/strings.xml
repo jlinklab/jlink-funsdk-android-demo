@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">XMFunSDKDemo</string>
+    <string name="app_name">FunSDKDemo</string>
     <string name="app_welcome">欢迎使用FunSDKDemo!\n©2025, Powered by JFTECH.</string>
     <string name="set_user">用户相关</string>
     <string name="set_dev">添加设备</string>
@@ -368,7 +368,7 @@
     <string name="dev_type_carmate">汽车伴侣</string>
     <string name="dev_type_bigeye">大眼睛行车记录仪</string>
     <string name="dev_type_smalleye">小雨点</string>
-    <string name="dev_type_boutiquerotot">雄迈摇头机</string>
+    <string name="dev_type_boutiquerotot">摇头机</string>
     <string name="dev_type_sportcamera">运动摄像机</string>
     <string name="dev_type_smallraindrops_fisheye">鱼眼小雨点</string>
     <string name="dev_type_lamp_fisheye">鱼眼灯泡/全景智能灯泡</string>
@@ -809,7 +809,7 @@
     <string name="setting_all_day_video">全天录像</string>
     <string name="record_alarm">报警录像</string>
     <string name="manual_alarm">手动警戒</string>
-    <string name="not_login_dev_list_tips">未使用AccountManager(包括XMAccountManager账号登录或LocalAccountManager本地临时登录)登录，只能将设备信息临时缓存，重启应用后无法查到设备信息</string>
+    <string name="not_login_dev_list_tips">未使用AccountManager(包括AccountManager账号登录或LocalAccountManager本地临时登录)登录，只能将设备信息临时缓存，重启应用后无法查到设备信息</string>
     <string name="is_modify_osd">是否要同步设备预览水印信息?</string>
     <string name="modify_dev_name_osd">修改设备水印</string>
     <string name="alarm_by_voice_light">声光报警</string>

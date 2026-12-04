@@ -1,0 +1,174 @@
+package demo.com.funsdkdemo.ui.device.config.intelligentvigilance.alert.presenter;
+
+import static com.lib.sdk.bean.HumanDetectionBean.IA_BIDIRECTION;
+import static com.lib.sdk.bean.HumanDetectionBean.IA_DIRECT_BACKWARD;
+import static com.lib.sdk.bean.HumanDetectionBean.IA_DIRECT_FORWARD;
+import static com.xm.ui.widget.drawgeometry.model.GeometryInfo.GEOMETRY_AO;
+import static com.xm.ui.widget.drawgeometry.model.GeometryInfo.GEOMETRY_L;
+import static com.xm.ui.widget.drawgeometry.model.GeometryInfo.GEOMETRY_PENTAGON;
+import static com.xm.ui.widget.drawgeometry.model.GeometryInfo.GEOMETRY_RECTANGLE;
+import static com.xm.ui.widget.drawgeometry.model.GeometryInfo.GEOMETRY_TRIANGLE;
+
+import com.basic.G;
+import com.lib.FunSDK;
+import com.xm.ui.widget.drawgeometry.model.GeometryInfo;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+
+import demo.com.funsdkdemo.R;
+import demo.com.funsdkdemo.ui.device.config.intelligentvigilance.alert.SmartAnalyzeAlertType;
+import demo.com.funsdkdemo.ui.device.config.intelligentvigilance.alert.model.FunctionViewItemElement;
+import demo.com.funsdkdemo.ui.device.config.intelligentvigilance.alert.view.AlertSetFunctionInterface;
+
+public class AlertSetFunctionPresenter {
+    private AlertSetFunctionInterface mSetFunctionInterface;
+    private HashMap<Integer,Boolean> directEnableMap;
+    private HashMap<Integer,Boolean> areaEnableMap;
+    private List<FunctionViewItemElement> itemList;
+    private int curSelectItemPos;
+    public AlertSetFunctionPresenter(AlertSetFunctionInterface functionInterface) {
+        this.mSetFunctionInterface = functionInterface;
+        directEnableMap = new HashMap<>();
+        directEnableMap.put(IA_DIRECT_FORWARD,false);
+        directEnableMap.put(IA_DIRECT_BACKWARD,false);
+        directEnableMap.put(IA_BIDIRECTION,false);
+
+        areaEnableMap = new HashMap<>();
+        areaEnableMap.put(GEOMETRY_TRIANGLE,false);
+        areaEnableMap.put(GEOMETRY_RECTANGLE,false);
+        areaEnableMap.put(GEOMETRY_PENTAGON,false);
+        areaEnableMap.put(GEOMETRY_L,false);
+        areaEnableMap.put(GEOMETRY_AO,false);
+    }
+
+    public void showShapeOnCanvas(int position, int ruleType) {
+        if (itemList == null || itemList.size() <= position) {
+            return;
+        }
+        this.curSelectItemPos = position;
+        int itemType = itemList.get(position).getItemType();
+        switch (ruleType) {
+            case SmartAnalyzeAlertType.ALERT_lINE_TYPE:
+                mSetFunctionInterface.setShapeType(GeometryInfo.GEOMETRY_LINE);
+                mSetFunctionInterface.setAlertLineType(itemType);
+                break;
+            case SmartAnalyzeAlertType.ALERT_AREA_TYPE:
+                mSetFunctionInterface.setShapeType(itemType);
+                break;
+        }
+    }
+
+    public int getCurSelectItemPos() {
+        return curSelectItemPos;
+    }
+
+    public int getItemType(int position) {
+        if (itemList == null || itemList.size() <= position) {
+            return 0;
+        }
+        return itemList.get(position).getItemType();
+    }
+
+    public int getCurSelItemType() {
+        if (itemList == null || itemList.size() <= curSelectItemPos) {
+            return 0;
+        }
+        return itemList.get(curSelectItemPos).getItemType();
+    }
+
+    public List<FunctionViewItemElement> initFunctionViewData(int type) {
+        itemList = new ArrayList();
+        switch (type) {
+            case SmartAnalyzeAlertType.ALERT_lINE_TYPE:
+                if (directEnableMap.get(IA_DIRECT_FORWARD)) {
+                    itemList.add(new FunctionViewItemElement(R.drawable.smart_analyze__line_right_nor,
+                            R.drawable.smart_analyze__line_right_sel,
+                            FunSDK.TS("smart_analyze_line_left"),IA_DIRECT_FORWARD));
+                }
+                if (directEnableMap.get(IA_DIRECT_BACKWARD)) {
+                    itemList.add(new FunctionViewItemElement(R.drawable.smart_analyze__line_left_nor,
+                            R.drawable.smart_analyze__line_left_sel,
+                            FunSDK.TS("smart_analyze_line_right"),IA_DIRECT_BACKWARD));
+                }
+                if (directEnableMap.get(IA_BIDIRECTION)) {
+                    itemList.add(new FunctionViewItemElement(R.drawable.smart_analyze__line_middle_nor,
+                            R.drawable.smart_analyze__line_middle_sel,
+                            FunSDK.TS("smart_analyze_line_middle"),IA_BIDIRECTION));
+                }
+                break;
+            case SmartAnalyzeAlertType.ALERT_AREA_TYPE:
+                if (areaEnableMap.get(GEOMETRY_TRIANGLE)) {
+                    itemList.add(new FunctionViewItemElement(R.drawable.smart_analyze_shape_triangle_nor,
+                            R.drawable.smart_analyze_shape_triangle_sel,
+                            FunSDK.TS("smart_analyze_shape_triangle"),GEOMETRY_TRIANGLE));
+                }
+                if (areaEnableMap.get(GEOMETRY_RECTANGLE)) {
+                    itemList.add(new FunctionViewItemElement(R.drawable.smart_analyze_shape_rectangle_nor,
+                            R.drawable.smart_analyze_shape_rectangle_sel,
+                            FunSDK.TS("smart_analyze_shape_rectangle"),GEOMETRY_RECTANGLE));
+                }
+                if (areaEnableMap.get(GEOMETRY_PENTAGON)) {
+                    itemList.add(new FunctionViewItemElement(R.drawable.smart_analyze_shape_pentagram_nor,
+                            R.drawable.smart_analyze_shape_pentagram_sel,
+                            FunSDK.TS("smart_analyze_shape_pentagram"),GEOMETRY_PENTAGON));
+                }
+                if (areaEnableMap.get(GEOMETRY_L)) {
+                    itemList.add(new FunctionViewItemElement(R.drawable.smart_analyze_shape_l_nor,
+                            R.drawable.smart_analyze_shape_l_sel,
+                            FunSDK.TS("smart_analyze_shape_l_sel"),GEOMETRY_L));
+                }
+                if (areaEnableMap.get(GEOMETRY_AO)) {
+                    itemList.add(new FunctionViewItemElement(R.drawable.smart_analyze_shape_concave_nor,
+                            R.drawable.smart_analyze_shape_concave_sel,
+                            FunSDK.TS("smart_analyze_shape_concave"),GEOMETRY_AO));
+
+                }
+                //itemList.add(new FunctionViewItemElement(R.drawable.smart_analyze_shape_customize_nor, R.drawable.smart_analyze_shape_customize_sel, FunSDK.TS("smart_analyze_shape_customize")));
+                break;
+        }
+        return itemList;
+    }
+
+    public void onDestroy() {
+        mSetFunctionInterface = null;
+    }
+
+    public void setDirectionMask(String directionMask) {
+        if (directEnableMap == null) {
+            directEnableMap = new HashMap<>();
+        }
+        long mask = G.getLongFromHex(directionMask);
+        int index = 0;
+        while (mask > 0) {
+            if ((mask & 0x01) == 1) {
+                directEnableMap.put(index,true);
+            }
+            index++;
+            mask = mask >> 1;
+        }
+    }
+
+    public void setAreaMask(String areaMask) {
+        if (areaEnableMap == null) {
+            areaEnableMap = new HashMap<>();
+        }
+        long mask = G.getLongFromHex(areaMask);
+        int index = 0;
+        while (mask > 0) {
+            if ((mask & 0x01) == 1) {
+                areaEnableMap.put(index + 1,true);
+            }
+            index++;
+            mask = mask >> 1;
+        }
+    }
+
+    public boolean isDirectionDlgShow() {
+        return directEnableMap != null
+                && directEnableMap.get(IA_DIRECT_FORWARD)
+                && directEnableMap.get(IA_DIRECT_BACKWARD)
+                && directEnableMap.get(IA_BIDIRECTION);
+    }
+}

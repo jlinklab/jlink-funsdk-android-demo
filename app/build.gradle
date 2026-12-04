@@ -3,10 +3,10 @@ apply plugin: 'org.jetbrains.kotlin.android'
 apply plugin: 'kotlin-kapt'
 
 android {
-    namespace 'demo.xm.com.xmfunsdkdemo'
+    namespace 'demo.com.funsdkdemo'
     compileSdkVersion 35
     defaultConfig {
-        applicationId "demo.xm.com.xmfunsdkdemo"
+        applicationId "demo.com.funsdkdemo"
         minSdkVersion 24
         buildToolsVersion "30.0.3"
         targetSdkVersion 35

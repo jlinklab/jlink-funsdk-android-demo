@@ -152,7 +152,7 @@
             android:textColor="@color/color_text_light1" />
     </LinearLayout>
 
-    <demo.xm.com.xmfunsdkdemo.ui.widget.SmartAnalyzeFunctionView
+    <demo.com.funsdkdemo.ui.widget.SmartAnalyzeFunctionView
         android:id="@+id/alert_set_function_smart_layout"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"

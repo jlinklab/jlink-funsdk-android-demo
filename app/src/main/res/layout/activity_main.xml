@@ -6,7 +6,7 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:background="@color/bg_gray"
-    tools:context="demo.xm.com.xmfunsdkdemo.ui.activity.MainActivity">
+    tools:context="demo.com.funsdkdemo.ui.activity.MainActivity">
 
     <!--<include-->
     <!--android:id="@+id/layoutTop"-->

@@ -107,7 +107,7 @@
                     android:background="@color/theme_color" />
 
 
-                <demo.xm.com.xmfunsdkdemo.ui.widget.NumberPicker
+                <demo.com.funsdkdemo.ui.widget.NumberPicker
                     android:id="@+id/numpicker_h"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
@@ -119,7 +119,7 @@
                     android:layout_height="match_parent"
                     android:background="#efeff5" />
 
-                <demo.xm.com.xmfunsdkdemo.ui.widget.NumberPicker
+                <demo.com.funsdkdemo.ui.widget.NumberPicker
                     android:id="@+id/numpicker_m"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"

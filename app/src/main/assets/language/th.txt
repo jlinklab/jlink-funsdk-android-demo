@@ -1147,7 +1147,7 @@ feedback_upload_log=กำลังส่งข้อมูล ...
 feedback_send_failed=ส่งผิดพลาด!
 logfile_not_exists=ไม่มีไฟล์บันทึก
 notification_notes=Note: feedback information needs to send mail permissions
-WeChat_Alarm_Follow_public_Tip=Keyword "雄迈智能生活" has been copied,in the WeChat search box paste and search
+WeChat_Alarm_Follow_public_Tip=Keyword "智能生活" has been copied,in the WeChat search box paste and search
 WeChat_Jfeye_Alarm_Follow_public_Tip=The keyword "巨峰智能生活" has been copied, and you can paste and search directly to Wechat.
 UserName_illegal=ชื่อผู้ใช้ไม่ถูกต้องโปรดพิมพ์ชื่อผู้ใช้อีกครั้ง.
 userName_Nopower=Username has no access rights,please modify the username
@@ -1434,10 +1434,10 @@ TR_advertisement=Advertisement
 TR_Have_Files_Need_Restore=There are important files to recover
 TR_Have_Files_Need_Restore_Tips=There are important files that need to be recovered. Do you want to restore them now?
 TR_Files_Restore=Files recovery...
-TR_Show_App_Privacy_Tips=Thanks for choosing XMEye. We have formulated the <a href='%s'>"Service Agreement"</a> and <a href='%s'>"Privacy Policy"</a> in accordance with relevant laws. Please read carefully and fully understand the relevant terms and conditions to understand our rules for handling your personal information and the purpose of applying for permission. If you agree, please click "Agree" and start accepting our service
+TR_Show_App_Privacy_Tips=Thanks for choosing FunSDKDemo. We have formulated the <a href='%s'>"Service Agreement"</a> and <a href='%s'>"Privacy Policy"</a> in accordance with relevant laws. Please read carefully and fully understand the relevant terms and conditions to understand our rules for handling your personal information and the purpose of applying for permission. If you agree, please click "Agree" and start accepting our service
 TR_Service_Agreement=Service Agreement
 TR_Privacy_Policy=Privacy Policy
-TR_Privacy_Tips_One=Thanks for choosing XMEye. We have formulated the
+TR_Privacy_Tips_One=Thanks for choosing FunSDKDemo. We have formulated the
 TR_Privacy_Tips_Two=in accordance with relevant laws. Please read carefully and fully understand the relevant terms and conditions to understand our rules for handling your personal information and the purpose of applying for permission. If you agree, please click "Agree" and start accepting our service.
 TR_And=and
 TR_Not_Agree_Service_Agreement_And_Privacy_Policy_Tips=Sorry, you can continue to use the software after agreeing to the service agreement and privacy policy terms

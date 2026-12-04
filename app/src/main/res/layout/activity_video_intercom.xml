@@ -48,7 +48,7 @@
             app:layout_constraintTop_toTopOf="parent"
             tools:text="大门的锁" />
 
-        <demo.xm.com.xmfunsdkdemo.ui.widget.HelpSuspendLayout
+        <demo.com.funsdkdemo.ui.widget.HelpSuspendLayout
             android:id="@+id/rl_camera_layout"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -82,7 +82,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="match_parent" />
 
-        </demo.xm.com.xmfunsdkdemo.ui.widget.HelpSuspendLayout>
+        </demo.com.funsdkdemo.ui.widget.HelpSuspendLayout>
 
         <FrameLayout
             android:layout_width="match_parent"
