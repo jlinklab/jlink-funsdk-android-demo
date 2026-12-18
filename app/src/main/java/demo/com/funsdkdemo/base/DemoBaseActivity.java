@@ -48,6 +48,12 @@ public abstract class DemoBaseActivity <T extends XMBasePresenter> extends XMBas
 
     private boolean isInit = false;
 
+    // 布局根 id 已不再叫 xm_root_layout，SDK 找不到根时会跳过整页翻译
+    @Override
+    protected ViewGroup getRootLayout() {
+        return (ViewGroup) findViewById(android.R.id.content);
+    }
+
     @Override
     protected void onResume() {
         super.onResume();
