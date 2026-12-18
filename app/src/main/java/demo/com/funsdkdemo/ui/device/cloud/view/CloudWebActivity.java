@@ -51,6 +51,7 @@ import com.lib.sdk.bean.web.H5TitleBean;
 import com.manager.account.XMAccountManager;
 import com.manager.account.countrycode.CountryCodeListener;
 import com.manager.account.countrycode.CountryCodeManager;
+import com.manager.account.countrycode.ServerIPUtils;
 import com.manager.db.DevDataCenter;
 import com.manager.db.XMDevInfo;
 import com.manager.db.XMUserInfo;
@@ -624,12 +625,11 @@ public class CloudWebActivity extends DemoBaseActivity<CloudWebPresenter> implem
     @JavascriptInterface
     public String getIPConfig() {
         try {
-            CountryCodeManager.getInstance().getSupportAreaCodeList("", new CountryCodeListener() {
-                @Override
-                public void onSupportAreaCodeList(PhoneRuleAndRegionBean phoneRuleAndRegionBean, int i) {
-                    ipConfigJson = new Gson().toJson(phoneRuleAndRegionBean.getDefaultCountry());
-                }
-            });
+
+            PhoneRuleAndRegionBean phoneRuleAndRegionBean = ServerIPUtils.loadRegionList(this);
+            if (phoneRuleAndRegionBean != null) {
+                ipConfigJson = new Gson().toJson(phoneRuleAndRegionBean.getDefaultCountry());
+            }
         } catch (Exception e) {
             e.printStackTrace();
         }

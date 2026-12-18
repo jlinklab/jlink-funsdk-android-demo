@@ -15,24 +15,38 @@ import android.os.Handler;
 import android.os.Looper;
 import android.os.Process;
 import android.provider.Settings;
+import android.text.Editable;
 import android.text.TextUtils;
+import android.text.TextWatcher;
 import android.view.View;
+import android.view.ViewGroup;
 import android.view.Window;
+import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.EditText;
+import android.widget.LinearLayout;
+import android.widget.ListView;
+import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 
 import com.basic.G;
 import com.blankj.utilcode.util.ToastUtils;
+import com.google.gson.Gson;
 import com.lib.EFUN_ERROR;
 import com.lib.FunSDK;
 import com.lib.sdk.bean.CountryFlagBean;
 import com.lib.sdk.bean.StringUtils;
+import com.lib.sdk.bean.account.PhoneLocalResp;
+import com.lib.sdk.bean.account.PhoneRuleAndRegionBean;
+import com.lib.sdk.bean.account.RegionBean;
 import com.lib.sdk.struct.SDBDeviceInfo;
 import com.manager.account.AccountManager;
 import com.manager.account.LocalAccountManager;
+import com.manager.account.countrycode.CountryCodeListener;
+import com.manager.account.countrycode.CountryCodeManager;
+import com.manager.account.countrycode.ServerIPUtils;
 import com.manager.db.DevDataCenter;
 import com.manager.db.XMDevInfo;
 import com.manager.device.DeviceManager;
@@ -44,11 +58,14 @@ import com.xm.base.code.ErrorCodeManager;
 import com.xm.ui.dialog.XMPromptDlg;
 import com.xm.ui.widget.XTitleBar;
 
+import java.util.ArrayList;
 import java.util.List;
 
 import demo.com.funsdkdemo.R;
 import demo.com.funsdkdemo.base.DemoBaseActivity;
 import demo.com.funsdkdemo.base.DemoConstant;
+import demo.com.funsdkdemo.bean.CountryItem;
+import demo.com.funsdkdemo.utils.CountryUtils;
 import demo.com.funsdkdemo.ui.activity.MainActivity;
 import demo.com.funsdkdemo.ui.activity.scanqrcode.CaptureActivity;
 import demo.com.funsdkdemo.ui.device.add.list.view.ChannelListActivity;
@@ -83,6 +100,7 @@ public class UserLoginActivity extends DemoBaseActivity<UserLoginPresenter> impl
         UserLoginContract.IUserLoginView, View.OnClickListener,DevDataCenter.OnSyncDevInfoToSDKListener {
     private EditText etUserName;
     private EditText etPwd;
+    private TextView tvCountry;
 
     private SharedPreferences pref;
     private SharedPreferences.Editor editor;
@@ -185,8 +203,182 @@ public class UserLoginActivity extends DemoBaseActivity<UserLoginPresenter> impl
         });
 
         (findViewById(R.id.btn_login_history)).setOnClickListener(this);
+
+        tvCountry = findViewById(R.id.tv_login_country);
+        tvCountry.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                showCountryDialog();
+            }
+        });
+        updateCountryLabel();
+
         pref = getSharedPreferences("data", MODE_PRIVATE);
         editor = getSharedPreferences("data", MODE_PRIVATE).edit();
+    }
+
+    /**
+     * 更新国家/地区入口显示：优先取用户手动选择的地区，其次取服务端返回的默认地区
+     */
+    private void updateCountryLabel() {
+        String code = ServerIPUtils.getCurrentCountryCode();
+        String name = null;
+        if (!TextUtils.isEmpty(code)) {
+            for (CountryItem item : CountryUtils.onlyLoadCountry(this)) {
+                if (code.equalsIgnoreCase(item.getIndex())) {
+                    name = item.getName();
+                    break;
+                }
+            }
+        }
+        if (TextUtils.isEmpty(name)) {
+            name = getString(R.string.user_login_country_auto);
+        }
+        tvCountry.setText(getString(R.string.user_login_country_label, name));
+    }
+
+    /**
+     * 展示国家/地区选择框：服务端区号列表(PhoneRuleAndRegionBean.phoneRule)与本地资产列表合并，
+     * 拉取失败时仅展示本地资产列表
+     */
+    private void showCountryDialog() {
+        showWaitDialog();
+        CountryCodeManager.getInstance().getSupportAreaCodeList("", new CountryCodeListener() {
+            @Override
+            public void onSupportAreaCodeList(PhoneRuleAndRegionBean phoneRuleAndRegion, int errorId) {
+                final List<PhoneLocalResp> phoneRules =
+                        (errorId >= 0 && phoneRuleAndRegion != null) ? phoneRuleAndRegion.getPhoneRule() : null;
+                final List<CountryItem> countries = CountryUtils.loadCountry(UserLoginActivity.this, phoneRules);
+                runOnUiThread(new Runnable() {
+                    @Override
+                    public void run() {
+                        if (isFinishing()) {
+                            return;
+                        }
+                        hideWaitDialog();
+                        updateCountryLabel();
+                        showCountryListDialog(countries);
+                    }
+                });
+            }
+        });
+    }
+
+    private void showCountryListDialog(final List<CountryItem> all) {
+        if (all.isEmpty()) {
+            showToast(getString(R.string.user_login_country_switch_failed, -1), Toast.LENGTH_SHORT);
+            return;
+        }
+        int pad = (int) (getResources().getDisplayMetrics().density * 16);
+        LinearLayout container = new LinearLayout(this);
+        container.setOrientation(LinearLayout.VERTICAL);
+        container.setPadding(pad, pad / 2, pad, 0);
+
+        final EditText etSearch = new EditText(this);
+        etSearch.setHint(R.string.user_login_country_search_hint);
+        etSearch.setSingleLine(true);
+        container.addView(etSearch, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+
+        ListView listView = new ListView(this);
+        container.addView(listView, new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, (int) (getResources().getDisplayMetrics().density * 360)));
+
+        final List<CountryItem> filtered = new ArrayList<>(all);
+        final ArrayAdapter<CountryItem> adapter =
+                new ArrayAdapter<CountryItem>(this, android.R.layout.simple_list_item_2, android.R.id.text1, filtered) {
+                    @Override
+                    public View getView(int position, View convertView, ViewGroup parent) {
+                        View view = super.getView(position, convertView, parent);
+                        CountryItem item = getItem(position);
+                        if (item != null) {
+                            ((TextView) view.findViewById(android.R.id.text1)).setText(item.getName());
+                            String sub = TextUtils.isEmpty(item.getAreaCode())
+                                    ? (item.getIndex() == null ? "" : item.getIndex())
+                                    : item.getAreaCode() + " " + (item.getIndex() == null ? "" : item.getIndex());
+                            ((TextView) view.findViewById(android.R.id.text2)).setText(sub);
+                        }
+                        return view;
+                    }
+                };
+        listView.setAdapter(adapter);
+
+        final AlertDialog dialog = new AlertDialog.Builder(this)
+                .setTitle(R.string.user_login_country_title)
+                .setView(container)
+                .setNegativeButton(R.string.common_cancel, null)
+                .create();
+        listView.setOnItemClickListener((parent, view, position, id) -> {
+            CountryItem item = filtered.get(position);
+            dialog.dismiss();
+            switchCountry(item);
+        });
+        etSearch.addTextChangedListener(new TextWatcher() {
+            @Override
+            public void beforeTextChanged(CharSequence s, int start, int count, int after) {
+            }
+
+            @Override
+            public void onTextChanged(CharSequence s, int start, int before, int count) {
+            }
+
+            @Override
+            public void afterTextChanged(Editable s) {
+                String keyword = s.toString().trim();
+                filtered.clear();
+                for (CountryItem item : all) {
+                    if (TextUtils.isEmpty(keyword)
+                            || containsIgnoreCase(item.getName(), keyword)
+                            || containsIgnoreCase(item.getIndex(), keyword)
+                            || containsIgnoreCase(item.getAreaCode(), keyword)) {
+                        filtered.add(item);
+                    }
+                }
+                adapter.notifyDataSetChanged();
+            }
+        });
+        dialog.show();
+    }
+
+    private static boolean containsIgnoreCase(String source, String keyword) {
+        return source != null && source.toLowerCase().contains(keyword.toLowerCase());
+    }
+
+    /**
+     * 调用 SDK 封装的 ServerIPUtils，仅传入国家码即可切换各服务器域名
+     */
+    private void switchCountry(final CountryItem item) {
+        showWaitDialog();
+        ServerIPUtils.switchServerIPByCountryNo(item.getIndex(), new ServerIPUtils.OnSwitchCountryListener() {
+            @Override
+            public void onResult(final int errorId, final RegionBean region) {
+                runOnUiThread(new Runnable() {
+                    @Override
+                    public void run() {
+                        if (isFinishing()) {
+                            return;
+                        }
+                        hideWaitDialog();
+                        if (errorId >= 0 ) {
+                            updateCountryLabel();
+
+                            if(region==null){
+                                //当前国家/地区无服务域名，切换到默认域名
+                                showToast(getString(R.string.user_login_country_switch_default),
+                                        Toast.LENGTH_LONG);
+                            } else {
+                                String server = TextUtils.isEmpty(region.getAmsUrl())
+                                        ? "" : region.getAmsUrl();
+                                showToast(getString(R.string.user_login_country_switch_success, item.getName(), server),
+                                        Toast.LENGTH_LONG);
+                            }
+                        } else {
+                            showToast(getString(R.string.user_login_country_switch_failed, errorId), Toast.LENGTH_LONG);
+                        }
+                    }
+                });
+            }
+        });
     }
 
 

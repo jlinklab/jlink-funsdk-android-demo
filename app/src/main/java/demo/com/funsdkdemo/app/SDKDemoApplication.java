@@ -17,6 +17,7 @@ import com.lib.FunSDK;
 import com.lib.SDKCONST;
 import com.lib.sdk.bean.StringUtils;
 import com.manager.XMFunSDKManager;
+import com.manager.account.countrycode.ServerIPUtils;
 import com.manager.path.PathManager;
 import com.utils.FileUtils;
 import com.utils.PathUtils;
@@ -91,6 +92,14 @@ public class SDKDemoApplication extends Application {
                     appSecret,
                     appMovedcard,
                     true);
+
+            /**
+             * 注意这个方法和FunSDK.SysSetServerIPPort()的设置会相互覆盖
+             * 如果不使用国家/地区切换，可以注释掉这个方法
+             * 恢复用户上次选择的国家/地区对应的服务器域名
+             * Restore the server domains of the country/region selected by the user last time
+             */
+            ServerIPUtils.initServerIPByCountry();
 
             /**
              * 有其他定制的服务，在initXMCloudPlatform之后再按照你的需求调用不同的接口

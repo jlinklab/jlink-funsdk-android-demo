@@ -19,6 +19,7 @@ import com.manager.account.XMAccountManager;
 import com.manager.account.countrycode.CountryCodeListener;
 import com.manager.account.countrycode.CountryCodeManager;
 import com.manager.account.countrycode.ICountryCodeManager;
+import com.manager.account.countrycode.ServerIPUtils;
 import com.manager.account.share.ShareManager;
 import com.manager.db.DevDataCenter;
 import com.manager.db.XMDevInfo;
@@ -134,19 +135,6 @@ public class UserLoginPresenter extends XMBasePresenter<AccountManager> implemen
             @Override
             public void onSupportAreaCodeList(PhoneRuleAndRegionBean phoneRuleAndRegion, int errorId) {
                 if (errorId >= 0 && phoneRuleAndRegion != null) {
-                   //phoneRuleAndRegion.urlVersion 是当前数据的版本，该数据需要缓存到本地，
-                    // 下次启动APP的时候先从本地缓存读取，然后通过本地数据的版本从服务器更新数据，如果有新版本会返回数据，没有版本则返回空数据
-                   // phoneRuleAndRegion.getRegionUrl() 返回的是国家/地区列表，包括区号、各个服务的域名
-                    if (!TextUtils.isEmpty(phoneRuleAndRegion.getDefaultCountry().getAmsUrl())) {
-                        FunSDK.SysSetServerIPPort("MI_SERVER", phoneRuleAndRegion.getDefaultCountry().getAmsUrl(), 443);
-                    } else {
-                        FunSDK.SysSetServerIPPort("MI_SERVER", "https://ams.jftechws.com", 443);
-                    }
-                    if (!TextUtils.isEmpty(phoneRuleAndRegion.getDefaultCountry().getCapsUrl())) {
-                        FunSDK.SysSetServerIPPort("CAPS_SERVER",phoneRuleAndRegion.getDefaultCountry().getCapsUrl(), 443);
-                    } else {
-                        FunSDK.SysSetServerIPPort("CAPS_SERVER", "https://caps.jftechws.com", 443);
-                    }
                     if (iUserLoginView != null && phoneRuleAndRegion.getDefaultCountry()!=null) {
                         SPUtil.getInstance(iUserLoginView.getContext())
                                 .setSettingParam(DEFAULT_COUNTRY_REGION, new Gson().toJson(phoneRuleAndRegion.getDefaultCountry()));

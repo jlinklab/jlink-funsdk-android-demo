@@ -29,12 +29,25 @@
             android:src="@mipmap/logo_app" />
 
         <LinearLayout
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="15dp"
             android:background="@drawable/login_bg"
             android:orientation="vertical"
             android:padding="15dp">
+
+            <!--国家/地区切换入口：根据国家码切换各服务器域名-->
+            <TextView
+                android:id="@+id/tv_login_country"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/common_button_selector_trans"
+                android:drawablePadding="4dp"
+                android:padding="8dp"
+                android:textColor="#ff959595"
+                android:textSize="15sp" />
 
             <RelativeLayout
                 android:layout_width="match_parent"

@@ -84,6 +84,13 @@
     <string name="user_login_noaccount">没有账号?</string>
     <string name="user_login_register">快速注册账号</string>
     <string name="user_login_please_input_username_and_pwd">请输入账号和密码</string>
+    <string name="user_login_country_label">国家/地区：%1$s ▾</string>
+    <string name="user_login_country_auto">不指定国家</string>
+    <string name="user_login_country_title">选择国家/地区</string>
+    <string name="user_login_country_search_hint">搜索国家/地区（如 中国 / CN / +86）</string>
+    <string name="user_login_country_switch_success">已切换：%1$s\n服务器：%2$s</string>
+    <string name="user_login_country_switch_failed">切换失败：%1$d</string>
+    <string name="user_login_country_switch_default">当前国家/地区无服务域名，切换到默认域名</string>
 
     <string name="user_register_china">中国 +86</string>
     <string name="user_register_get_verify_code">点击获取</string>

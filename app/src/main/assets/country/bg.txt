@@ -1,0 +1,1104 @@
+{
+  "RESULT" : [
+    {
+      "name" : "Сан Марино",
+      "index" : "SM",
+      "areaCode" : "+378"
+    },
+    {
+      "name" : "Мексико",
+      "index" : "MX",
+      "areaCode" : "+52"
+    },
+    {
+      "name" : "Сенегал",
+      "index" : "SN",
+      "areaCode" : "+221"
+    },
+    {
+      "name" : "Американски Вирджински острови",
+      "index" : "VI",
+      "areaCode" : "+1284"
+    },
+    {
+      "name" : "Малайзия",
+      "index" : "MY",
+      "areaCode" : "+60"
+    },
+    {
+      "name" : "Бразилия",
+      "index" : "BR",
+      "areaCode" : "+55"
+    },
+    {
+      "name" : "Португалия",
+      "index" : "PT",
+      "areaCode" : "+351"
+    },
+    {
+      "name" : "Сомалия",
+      "index" : "SO",
+      "areaCode" : "+252"
+    },
+    {
+      "name" : "Йемен",
+      "index" : "YE",
+      "areaCode" : "+967"
+    },
+    {
+      "name" : "Мозамбик",
+      "index" : "MZ",
+      "areaCode" : "+258"
+    },
+    {
+      "name" : "Бахамски острови",
+      "index" : "BS",
+      "areaCode" : "+1242"
+    },
+    {
+      "name" : "Кения",
+      "index" : "KE",
+      "areaCode" : "+254"
+    },
+    {
+      "name" : "Бутан",
+      "index" : "BT",
+      "areaCode" : "+975"
+    },
+    {
+      "name" : "Палау",
+      "index" : "PW",
+      "areaCode" : "+680"
+    },
+    {
+      "name" : "Намибия",
+      "index" : "NA",
+      "areaCode" : "+264"
+    },
+    {
+      "name" : "Хонконг",
+      "index" : "HK",
+      "areaCode" : "+852"
+    },
+    {
+      "name" : "Суринам",
+      "index" : "SR",
+      "areaCode" : "+597"
+    },
+    {
+      "name" : "Виетнам",
+      "index" : "VN",
+      "areaCode" : "+84"
+    },
+    {
+      "name" : "Киргизстан",
+      "index" : "KG",
+      "areaCode" : "+996"
+    },
+    {
+      "name" : "Парагвай",
+      "index" : "PY",
+      "areaCode" : "+595"
+    },
+    {
+      "name" : "Ботсвана",
+      "index" : "BW",
+      "areaCode" : "+267"
+    },
+    {
+      "name" : "Нова Каледония",
+      "index" : "NC",
+      "areaCode" : "+687"
+    },
+    {
+      "name" : "Еритрея",
+      "index" : "ER",
+      "areaCode" : "+291"
+    },
+    {
+      "name" : "Камбоджа",
+      "index" : "KH",
+      "areaCode" : "+855"
+    },
+    {
+      "name" : "Сао Томе и Принсипи",
+      "index" : "ST",
+      "areaCode" : "+239"
+    },
+    {
+      "name" : "Испания",
+      "index" : "ES",
+      "areaCode" : "+34"
+    },
+    {
+      "name" : "Хондурас",
+      "index" : "HN",
+      "areaCode" : "+504"
+    },
+    {
+      "name" : "Кирибати",
+      "index" : "KI",
+      "areaCode" : "+686"
+    },
+    {
+      "name" : "Салвадор",
+      "index" : "SV",
+      "areaCode" : "+503"
+    },
+    {
+      "name" : "Беларус",
+      "index" : "BY",
+      "areaCode" : "+375"
+    },
+    {
+      "name" : "Нигер",
+      "index" : "NE",
+      "areaCode" : "+227"
+    },
+    {
+      "name" : "Етиопия",
+      "index" : "ET",
+      "areaCode" : "+251"
+    },
+    {
+      "name" : "Белиз",
+      "index" : "BZ",
+      "areaCode" : "+501"
+    },
+    {
+      "name" : "Катар",
+      "index" : "QA",
+      "areaCode" : "+974"
+    },
+    {
+      "name" : "Синт Мартен",
+      "index" : "SX",
+      "areaCode" : "+1721"
+    },
+    {
+      "name" : "Нигерия",
+      "index" : "NG",
+      "areaCode" : "+234"
+    },
+    {
+      "name" : "Сирия",
+      "index" : "SY",
+      "areaCode" : "+963"
+    },
+    {
+      "name" : "Хърватия",
+      "index" : "HR",
+      "areaCode" : "+385"
+    },
+    {
+      "name" : "Канада",
+      "index" : "CA",
+      "areaCode" : "+1"
+    },
+    {
+      "name" : "Коморски острови",
+      "index" : "KM",
+      "areaCode" : "+269"
+    },
+    {
+      "name" : "Есватини",
+      "index" : "SZ",
+      "areaCode" : "+268"
+    },
+    {
+      "name" : "Никарагуа",
+      "index" : "NI",
+      "areaCode" : "+505"
+    },
+    {
+      "name" : "Сейнт Китс и Невис",
+      "index" : "KN",
+      "areaCode" : "+1869"
+    },
+    {
+      "name" : "Вануату",
+      "index" : "VU",
+      "areaCode" : "+678"
+    },
+    {
+      "name" : "Хаити",
+      "index" : "HT",
+      "areaCode" : "+509"
+    },
+    {
+      "name" : "Унгария",
+      "index" : "HU",
+      "areaCode" : "+36"
+    },
+    {
+      "name" : "Конго (Киншаса)",
+      "index" : "CD",
+      "areaCode" : "+243"
+    },
+    {
+      "name" : "Северна Корея",
+      "index" : "KP",
+      "areaCode" : "+850"
+    },
+    {
+      "name" : "Нидерландия",
+      "index" : "NL",
+      "areaCode" : "+31"
+    },
+    {
+      "name" : "Майот",
+      "index" : "YT",
+      "areaCode" : "+269"
+    },
+    {
+      "name" : "Южна Корея",
+      "index" : "KR",
+      "areaCode" : "+82"
+    },
+    {
+      "name" : "Централноафриканска република",
+      "index" : "CF",
+      "areaCode" : "+236"
+    },
+    {
+      "name" : "острови Търкс и Кайкос",
+      "index" : "TC",
+      "areaCode" : "+1649"
+    },
+    {
+      "name" : "Чад",
+      "index" : "TD",
+      "areaCode" : "+235"
+    },
+    {
+      "name" : "Конго (Бразавил)",
+      "index" : "CG",
+      "areaCode" : "+242"
+    },
+    {
+      "name" : "Норвегия",
+      "index" : "NO",
+      "areaCode" : "+47"
+    },
+    {
+      "name" : "Швейцария",
+      "index" : "CH",
+      "areaCode" : "+41"
+    },
+    {
+      "name" : "Непал",
+      "index" : "NP",
+      "areaCode" : "+977"
+    },
+    {
+      "name" : "Кот д’Ивоар",
+      "index" : "CI",
+      "areaCode" : "+225"
+    },
+    {
+      "name" : "Того",
+      "index" : "TG",
+      "areaCode" : "+228"
+    },
+    {
+      "name" : "Кувейт",
+      "index" : "KW",
+      "areaCode" : "+965"
+    },
+    {
+      "name" : "Науру",
+      "index" : "NR",
+      "areaCode" : "+674"
+    },
+    {
+      "name" : "острови Кук",
+      "index" : "CK",
+      "areaCode" : "+682"
+    },
+    {
+      "name" : "Тайланд",
+      "index" : "TH",
+      "areaCode" : "+66"
+    },
+    {
+      "name" : "Чили",
+      "index" : "CL",
+      "areaCode" : "+56"
+    },
+    {
+      "name" : "Кайманови острови",
+      "index" : "KY",
+      "areaCode" : "+1345"
+    },
+    {
+      "name" : "Камерун",
+      "index" : "CM",
+      "areaCode" : "+237"
+    },
+    {
+      "name" : "Таджикистан",
+      "index" : "TJ",
+      "areaCode" : "+992"
+    },
+    {
+      "name" : "Казахстан",
+      "index" : "KZ",
+      "areaCode" : "+7"
+    },
+    {
+      "name" : "Китай",
+      "index" : "CN",
+      "areaCode" : "+86"
+    },
+    {
+      "name" : "Финландия",
+      "index" : "FI",
+      "areaCode" : "+358"
+    },
+    {
+      "name" : "Индонезия",
+      "index" : "ID",
+      "areaCode" : "+62"
+    },
+    {
+      "name" : "Южна Африка",
+      "index" : "ZA",
+      "areaCode" : "+27"
+    },
+    {
+      "name" : "Тимор Лесте",
+      "index" : "TL",
+      "areaCode" : "+670"
+    },
+    {
+      "name" : "Колумбия",
+      "index" : "CO",
+      "areaCode" : "+57"
+    },
+    {
+      "name" : "Фиджи",
+      "index" : "FJ",
+      "areaCode" : "+679"
+    },
+    {
+      "name" : "Ирландия",
+      "index" : "IE",
+      "areaCode" : "+353"
+    },
+    {
+      "name" : "Туркменистан",
+      "index" : "TM",
+      "areaCode" : "+993"
+    },
+    {
+      "name" : "Лаос",
+      "index" : "LA",
+      "areaCode" : "+856"
+    },
+    {
+      "name" : "Тунис",
+      "index" : "TN",
+      "areaCode" : "+216"
+    },
+    {
+      "name" : "Ливан",
+      "index" : "LB",
+      "areaCode" : "+961"
+    },
+    {
+      "name" : "Тонга",
+      "index" : "TO",
+      "areaCode" : "+676"
+    },
+    {
+      "name" : "Коста Рика",
+      "index" : "CR",
+      "areaCode" : "+506"
+    },
+    {
+      "name" : "Сейнт Лусия",
+      "index" : "LC",
+      "areaCode" : "+1758"
+    },
+    {
+      "name" : "Нова Зеландия",
+      "index" : "NZ",
+      "areaCode" : "+64"
+    },
+    {
+      "name" : "Фарьорски острови",
+      "index" : "FO",
+      "areaCode" : "+298"
+    },
+    {
+      "name" : "Турция",
+      "index" : "TR",
+      "areaCode" : "+90"
+    },
+    {
+      "name" : "Куба",
+      "index" : "CU",
+      "areaCode" : "+53"
+    },
+    {
+      "name" : "Кабо Верде",
+      "index" : "CV",
+      "areaCode" : "+238"
+    },
+    {
+      "name" : "Израел",
+      "index" : "IL",
+      "areaCode" : "+972"
+    },
+    {
+      "name" : "Тринидад и Тобаго",
+      "index" : "TT",
+      "areaCode" : "+1868"
+    },
+    {
+      "name" : "Кюрасао",
+      "index" : "CW",
+      "areaCode" : "+599"
+    },
+    {
+      "name" : "Франция",
+      "index" : "FR",
+      "areaCode" : "+33"
+    },
+    {
+      "name" : "Индия",
+      "index" : "IN",
+      "areaCode" : "+91"
+    },
+    {
+      "name" : "Лихтенщайн",
+      "index" : "LI",
+      "areaCode" : "+423"
+    },
+    {
+      "name" : "Кипър",
+      "index" : "CY",
+      "areaCode" : "+357"
+    },
+    {
+      "name" : "остров Възнесение",
+      "index" : "AC",
+      "areaCode" : "+247"
+    },
+    {
+      "name" : "Тайван",
+      "index" : "TW",
+      "areaCode" : "+886"
+    },
+    {
+      "name" : "Шри Ланка",
+      "index" : "LK",
+      "areaCode" : "+94"
+    },
+    {
+      "name" : "Чехия",
+      "index" : "CZ",
+      "areaCode" : "+420"
+    },
+    {
+      "name" : "Андора",
+      "index" : "AD",
+      "areaCode" : "+376"
+    },
+    {
+      "name" : "Замбия",
+      "index" : "ZM",
+      "areaCode" : "+260"
+    },
+    {
+      "name" : "Самоа",
+      "index" : "WS",
+      "areaCode" : "+685"
+    },
+    {
+      "name" : "Ирак",
+      "index" : "IQ",
+      "areaCode" : "+964"
+    },
+    {
+      "name" : "Обединени арабски емирства",
+      "index" : "AE",
+      "areaCode" : "+971"
+    },
+    {
+      "name" : "Иран",
+      "index" : "IR",
+      "areaCode" : "+98"
+    },
+    {
+      "name" : "Афганистан",
+      "index" : "AF",
+      "areaCode" : "+93"
+    },
+    {
+      "name" : "Танзания",
+      "index" : "TZ",
+      "areaCode" : "+255"
+    },
+    {
+      "name" : "Исландия",
+      "index" : "IS",
+      "areaCode" : "+354"
+    },
+    {
+      "name" : "Антигуа и Барбуда",
+      "index" : "AG",
+      "areaCode" : "+1268"
+    },
+    {
+      "name" : "Италия",
+      "index" : "IT",
+      "areaCode" : "+39"
+    },
+    {
+      "name" : "Реюнион",
+      "index" : "RE",
+      "areaCode" : "+262"
+    },
+    {
+      "name" : "Украйна",
+      "index" : "UA",
+      "areaCode" : "+380"
+    },
+    {
+      "name" : "Ангуила",
+      "index" : "AI",
+      "areaCode" : "+1264"
+    },
+    {
+      "name" : "Германия",
+      "index" : "DE",
+      "areaCode" : "+49"
+    },
+    {
+      "name" : "Либерия",
+      "index" : "LR",
+      "areaCode" : "+231"
+    },
+    {
+      "name" : "Габон",
+      "index" : "GA",
+      "areaCode" : "+241"
+    },
+    {
+      "name" : "Оман",
+      "index" : "OM",
+      "areaCode" : "+968"
+    },
+    {
+      "name" : "Лесото",
+      "index" : "LS",
+      "areaCode" : "+266"
+    },
+    {
+      "name" : "Обединеното кралство",
+      "index" : "GB",
+      "areaCode" : "+44"
+    },
+    {
+      "name" : "Албания",
+      "index" : "AL",
+      "areaCode" : "+355"
+    },
+    {
+      "name" : "Литва",
+      "index" : "LT",
+      "areaCode" : "+370"
+    },
+    {
+      "name" : "Армения",
+      "index" : "AM",
+      "areaCode" : "+374"
+    },
+    {
+      "name" : "Зимбабве",
+      "index" : "ZW",
+      "areaCode" : "+263"
+    },
+    {
+      "name" : "Люксембург",
+      "index" : "LU",
+      "areaCode" : "+352"
+    },
+    {
+      "name" : "Гренада",
+      "index" : "GD",
+      "areaCode" : "+1473"
+    },
+    {
+      "name" : "Латвия",
+      "index" : "LV",
+      "areaCode" : "+371"
+    },
+    {
+      "name" : "Джибути",
+      "index" : "DJ",
+      "areaCode" : "+253"
+    },
+    {
+      "name" : "Грузия",
+      "index" : "GE",
+      "areaCode" : "+995"
+    },
+    {
+      "name" : "Ангола",
+      "index" : "AO",
+      "areaCode" : "+244"
+    },
+    {
+      "name" : "Уганда",
+      "index" : "UG",
+      "areaCode" : "+256"
+    },
+    {
+      "name" : "Дания",
+      "index" : "DK",
+      "areaCode" : "+45"
+    },
+    {
+      "name" : "Френска Гвиана",
+      "index" : "GF",
+      "areaCode" : "+594"
+    },
+    {
+      "name" : "Либия",
+      "index" : "LY",
+      "areaCode" : "+218"
+    },
+    {
+      "name" : "Доминика",
+      "index" : "DM",
+      "areaCode" : "+1767"
+    },
+    {
+      "name" : "Гана",
+      "index" : "GH",
+      "areaCode" : "+233"
+    },
+    {
+      "name" : "Аржентина",
+      "index" : "AR",
+      "areaCode" : "+54"
+    },
+    {
+      "name" : "Румъния",
+      "index" : "RO",
+      "areaCode" : "+40"
+    },
+    {
+      "name" : "Гибралтар",
+      "index" : "GI",
+      "areaCode" : "+350"
+    },
+    {
+      "name" : "Американска Самоа",
+      "index" : "AS",
+      "areaCode" : "+1684"
+    },
+    {
+      "name" : "Доминиканска република",
+      "index" : "DO",
+      "areaCode" : "+1809"
+    },
+    {
+      "name" : "Австрия",
+      "index" : "AT",
+      "areaCode" : "+43"
+    },
+    {
+      "name" : "Австралия",
+      "index" : "AU",
+      "areaCode" : "+61"
+    },
+    {
+      "name" : "Мароко",
+      "index" : "MA",
+      "areaCode" : "+212"
+    },
+    {
+      "name" : "Сърбия",
+      "index" : "RS",
+      "areaCode" : "+381"
+    },
+    {
+      "name" : "Гренландия",
+      "index" : "GL",
+      "areaCode" : "+299"
+    },
+    {
+      "name" : "Гамбия",
+      "index" : "GM",
+      "areaCode" : "+220"
+    },
+    {
+      "name" : "Аруба",
+      "index" : "AW",
+      "areaCode" : "+297"
+    },
+    {
+      "name" : "Монако",
+      "index" : "MC",
+      "areaCode" : "+377"
+    },
+    {
+      "name" : "Русия",
+      "index" : "RU",
+      "areaCode" : "+7"
+    },
+    {
+      "name" : "Молдова",
+      "index" : "MD",
+      "areaCode" : "+373"
+    },
+    {
+      "name" : "Гвинея",
+      "index" : "GN",
+      "areaCode" : "+224"
+    },
+    {
+      "name" : "Черна гора",
+      "index" : "ME",
+      "areaCode" : "+382"
+    },
+    {
+      "name" : "Руанда",
+      "index" : "RW",
+      "areaCode" : "+250"
+    },
+    {
+      "name" : "Азербайджан",
+      "index" : "AZ",
+      "areaCode" : "+994"
+    },
+    {
+      "name" : "Панама",
+      "index" : "PA",
+      "areaCode" : "+507"
+    },
+    {
+      "name" : "Гваделупа",
+      "index" : "GP",
+      "areaCode" : "+590"
+    },
+    {
+      "name" : "Съединени щати",
+      "index" : "US",
+      "areaCode" : "+1"
+    },
+    {
+      "name" : "Мадагаскар",
+      "index" : "MG",
+      "areaCode" : "+261"
+    },
+    {
+      "name" : "Екваториална Гвинея",
+      "index" : "GQ",
+      "areaCode" : "+240"
+    },
+    {
+      "name" : "Гърция",
+      "index" : "GR",
+      "areaCode" : "+30"
+    },
+    {
+      "name" : "Босна и Херцеговина",
+      "index" : "BA",
+      "areaCode" : "+387"
+    },
+    {
+      "name" : "Ямайка",
+      "index" : "JM",
+      "areaCode" : "+1876"
+    },
+    {
+      "name" : "Барбадос",
+      "index" : "BB",
+      "areaCode" : "+1246"
+    },
+    {
+      "name" : "Перу",
+      "index" : "PE",
+      "areaCode" : "+51"
+    },
+    {
+      "name" : "Гватемала",
+      "index" : "GT",
+      "areaCode" : "+502"
+    },
+    {
+      "name" : "Йордания",
+      "index" : "JO",
+      "areaCode" : "+962"
+    },
+    {
+      "name" : "Алжир",
+      "index" : "DZ",
+      "areaCode" : "+213"
+    },
+    {
+      "name" : "Гуам",
+      "index" : "GU",
+      "areaCode" : "+1671"
+    },
+    {
+      "name" : "Бангладеш",
+      "index" : "BD",
+      "areaCode" : "+880"
+    },
+    {
+      "name" : "Япония",
+      "index" : "JP",
+      "areaCode" : "+81"
+    },
+    {
+      "name" : "Френска Полинезия",
+      "index" : "PF",
+      "areaCode" : "+689"
+    },
+    {
+      "name" : "Мали",
+      "index" : "ML",
+      "areaCode" : "+223"
+    },
+    {
+      "name" : "Белгия",
+      "index" : "BE",
+      "areaCode" : "+32"
+    },
+    {
+      "name" : "Папуа-Нова Гвинея",
+      "index" : "PG",
+      "areaCode" : "+675"
+    },
+    {
+      "name" : "Саудитска Арабия",
+      "index" : "SA",
+      "areaCode" : "+966"
+    },
+    {
+      "name" : "Соломонови острови",
+      "index" : "SB",
+      "areaCode" : "+677"
+    },
+    {
+      "name" : "Мианмар (Бирма)",
+      "index" : "MM",
+      "areaCode" : "+95"
+    },
+    {
+      "name" : "Гвинея-Бисау",
+      "index" : "GW",
+      "areaCode" : "+245"
+    },
+    {
+      "name" : "Буркина Фасо",
+      "index" : "BF",
+      "areaCode" : "+226"
+    },
+    {
+      "name" : "Филипини",
+      "index" : "PH",
+      "areaCode" : "+63"
+    },
+    {
+      "name" : "Сейшели",
+      "index" : "SC",
+      "areaCode" : "+248"
+    },
+    {
+      "name" : "Монголия",
+      "index" : "MN",
+      "areaCode" : "+976"
+    },
+    {
+      "name" : "България",
+      "index" : "BG",
+      "areaCode" : "+359"
+    },
+    {
+      "name" : "Судан",
+      "index" : "SD",
+      "areaCode" : "+249"
+    },
+    {
+      "name" : "Уругвай",
+      "index" : "UY",
+      "areaCode" : "+598"
+    },
+    {
+      "name" : "Северна Македония",
+      "index" : "MKD",
+      "areaCode" : "+389"
+    },
+    {
+      "name" : "Макао",
+      "index" : "MO",
+      "areaCode" : "+853"
+    },
+    {
+      "name" : "Еквадор",
+      "index" : "EC",
+      "areaCode" : "+593"
+    },
+    {
+      "name" : "Гаяна",
+      "index" : "GY",
+      "areaCode" : "+592"
+    },
+    {
+      "name" : "Бахрейн",
+      "index" : "BH",
+      "areaCode" : "+973"
+    },
+    {
+      "name" : "Швеция",
+      "index" : "SE",
+      "areaCode" : "+46"
+    },
+    {
+      "name" : "Северни Мариански острови",
+      "index" : "MP",
+      "areaCode" : "+1670"
+    },
+    {
+      "name" : "Бурунди",
+      "index" : "BI",
+      "areaCode" : "+257"
+    },
+    {
+      "name" : "Пакистан",
+      "index" : "PK",
+      "areaCode" : "+92"
+    },
+    {
+      "name" : "Узбекистан",
+      "index" : "UZ",
+      "areaCode" : "+998"
+    },
+    {
+      "name" : "Мартиника",
+      "index" : "MQ",
+      "areaCode" : "+596"
+    },
+    {
+      "name" : "Естония",
+      "index" : "EE",
+      "areaCode" : "+372"
+    },
+    {
+      "name" : "Бенин",
+      "index" : "BJ",
+      "areaCode" : "+229"
+    },
+    {
+      "name" : "Полша",
+      "index" : "PL",
+      "areaCode" : "+48"
+    },
+    {
+      "name" : "Сингапур",
+      "index" : "SG",
+      "areaCode" : "+65"
+    },
+    {
+      "name" : "Мавритания",
+      "index" : "MR",
+      "areaCode" : "+222"
+    },
+    {
+      "name" : "Сен Пиер и Микелон",
+      "index" : "PM",
+      "areaCode" : "+508"
+    },
+    {
+      "name" : "Сейнт Винсънт и Гренадини",
+      "index" : "VC",
+      "areaCode" : "+1784"
+    },
+    {
+      "name" : "Монтсерат",
+      "index" : "MS",
+      "areaCode" : "+1664"
+    },
+    {
+      "name" : "Египет",
+      "index" : "EG",
+      "areaCode" : "+20"
+    },
+    {
+      "name" : "Сен Бартелеми",
+      "index" : "BL",
+      "areaCode" : "+970"
+    },
+    {
+      "name" : "Словения",
+      "index" : "SI",
+      "areaCode" : "+386"
+    },
+    {
+      "name" : "Малта",
+      "index" : "MT",
+      "areaCode" : "+356"
+    },
+    {
+      "name" : "Бермудски острови",
+      "index" : "BM",
+      "areaCode" : "+1441"
+    },
+    {
+      "name" : "Венецуела",
+      "index" : "VE",
+      "areaCode" : "+58"
+    },
+    {
+      "name" : "Мавриций",
+      "index" : "MU",
+      "areaCode" : "+230"
+    },
+    {
+      "name" : "Бруней Даруссалам",
+      "index" : "BN",
+      "areaCode" : "+673"
+    },
+    {
+      "name" : "Словакия",
+      "index" : "SK",
+      "areaCode" : "+421"
+    },
+    {
+      "name" : "Малдиви",
+      "index" : "MV",
+      "areaCode" : "+960"
+    },
+    {
+      "name" : "Боливия",
+      "index" : "BO",
+      "areaCode" : "+591"
+    },
+    {
+      "name" : "Сиера Леоне",
+      "index" : "SL",
+      "areaCode" : "+232"
+    },
+    {
+      "name" : "Британски Вирджински острови",
+      "index" : "VG",
+      "areaCode" : "+1340"
+    },
+    {
+      "name" : "Малави",
+      "index" : "MW",
+      "areaCode" : "+265"
+    },
+    {
+      "name" : "Пуерто Рико",
+      "index" : "PR",
+      "areaCode" : "+1787"
+    }
+  ]
+}

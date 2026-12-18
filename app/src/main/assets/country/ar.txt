@@ -1,0 +1,1104 @@
+{
+  "RESULT" : [
+    {
+      "name" : "سان مارينو",
+      "index" : "SM",
+      "areaCode" : "+378"
+    },
+    {
+      "name" : "المكسيك",
+      "index" : "MX",
+      "areaCode" : "+52"
+    },
+    {
+      "name" : "السنغال",
+      "index" : "SN",
+      "areaCode" : "+221"
+    },
+    {
+      "name" : "جزر فيرجن الأمريكية",
+      "index" : "VI",
+      "areaCode" : "+1284"
+    },
+    {
+      "name" : "ماليزيا",
+      "index" : "MY",
+      "areaCode" : "+60"
+    },
+    {
+      "name" : "البرازيل",
+      "index" : "BR",
+      "areaCode" : "+55"
+    },
+    {
+      "name" : "البرتغال",
+      "index" : "PT",
+      "areaCode" : "+351"
+    },
+    {
+      "name" : "الصومال",
+      "index" : "SO",
+      "areaCode" : "+252"
+    },
+    {
+      "name" : "اليمن",
+      "index" : "YE",
+      "areaCode" : "+967"
+    },
+    {
+      "name" : "موزمبيق",
+      "index" : "MZ",
+      "areaCode" : "+258"
+    },
+    {
+      "name" : "جزر البهاما",
+      "index" : "BS",
+      "areaCode" : "+1242"
+    },
+    {
+      "name" : "كينيا",
+      "index" : "KE",
+      "areaCode" : "+254"
+    },
+    {
+      "name" : "بوتان",
+      "index" : "BT",
+      "areaCode" : "+975"
+    },
+    {
+      "name" : "بالاو",
+      "index" : "PW",
+      "areaCode" : "+680"
+    },
+    {
+      "name" : "ناميبيا",
+      "index" : "NA",
+      "areaCode" : "+264"
+    },
+    {
+      "name" : "هونج كونج",
+      "index" : "HK",
+      "areaCode" : "+852"
+    },
+    {
+      "name" : "سورينام",
+      "index" : "SR",
+      "areaCode" : "+597"
+    },
+    {
+      "name" : "فيتنام",
+      "index" : "VN",
+      "areaCode" : "+84"
+    },
+    {
+      "name" : "قيرغيزستان",
+      "index" : "KG",
+      "areaCode" : "+996"
+    },
+    {
+      "name" : "باراغواي",
+      "index" : "PY",
+      "areaCode" : "+595"
+    },
+    {
+      "name" : "بوتسوانا",
+      "index" : "BW",
+      "areaCode" : "+267"
+    },
+    {
+      "name" : "كاليدونيا الجديدة",
+      "index" : "NC",
+      "areaCode" : "+687"
+    },
+    {
+      "name" : "إريتريا",
+      "index" : "ER",
+      "areaCode" : "+291"
+    },
+    {
+      "name" : "كمبوديا",
+      "index" : "KH",
+      "areaCode" : "+855"
+    },
+    {
+      "name" : "ساو تومي وبرينسيبي",
+      "index" : "ST",
+      "areaCode" : "+239"
+    },
+    {
+      "name" : "إسبانيا",
+      "index" : "ES",
+      "areaCode" : "+34"
+    },
+    {
+      "name" : "هندوراس",
+      "index" : "HN",
+      "areaCode" : "+504"
+    },
+    {
+      "name" : "كيريباتي",
+      "index" : "KI",
+      "areaCode" : "+686"
+    },
+    {
+      "name" : "السلفادور",
+      "index" : "SV",
+      "areaCode" : "+503"
+    },
+    {
+      "name" : "بيلاروس",
+      "index" : "BY",
+      "areaCode" : "+375"
+    },
+    {
+      "name" : "النيجر",
+      "index" : "NE",
+      "areaCode" : "+227"
+    },
+    {
+      "name" : "إثيوبيا",
+      "index" : "ET",
+      "areaCode" : "+251"
+    },
+    {
+      "name" : "بليز",
+      "index" : "BZ",
+      "areaCode" : "+501"
+    },
+    {
+      "name" : "قطر",
+      "index" : "QA",
+      "areaCode" : "+974"
+    },
+    {
+      "name" : "سانت مارتن",
+      "index" : "SX",
+      "areaCode" : "+1721"
+    },
+    {
+      "name" : "نيجيريا",
+      "index" : "NG",
+      "areaCode" : "+234"
+    },
+    {
+      "name" : "سوريا",
+      "index" : "SY",
+      "areaCode" : "+963"
+    },
+    {
+      "name" : "كرواتيا",
+      "index" : "HR",
+      "areaCode" : "+385"
+    },
+    {
+      "name" : "كندا",
+      "index" : "CA",
+      "areaCode" : "+1"
+    },
+    {
+      "name" : "جزر القمر",
+      "index" : "KM",
+      "areaCode" : "+269"
+    },
+    {
+      "name" : "إسواتيني",
+      "index" : "SZ",
+      "areaCode" : "+268"
+    },
+    {
+      "name" : "نيكاراغوا",
+      "index" : "NI",
+      "areaCode" : "+505"
+    },
+    {
+      "name" : "سانت كيتس ونيفيس",
+      "index" : "KN",
+      "areaCode" : "+1869"
+    },
+    {
+      "name" : "فانواتو",
+      "index" : "VU",
+      "areaCode" : "+678"
+    },
+    {
+      "name" : "هايتي",
+      "index" : "HT",
+      "areaCode" : "+509"
+    },
+    {
+      "name" : "هنغاريا",
+      "index" : "HU",
+      "areaCode" : "+36"
+    },
+    {
+      "name" : "الكونغو - كينشاسا",
+      "index" : "CD",
+      "areaCode" : "+243"
+    },
+    {
+      "name" : "كوريا الشمالية",
+      "index" : "KP",
+      "areaCode" : "+850"
+    },
+    {
+      "name" : "هولندا",
+      "index" : "NL",
+      "areaCode" : "+31"
+    },
+    {
+      "name" : "مايوت",
+      "index" : "YT",
+      "areaCode" : "+269"
+    },
+    {
+      "name" : "كوريا الجنوبية",
+      "index" : "KR",
+      "areaCode" : "+82"
+    },
+    {
+      "name" : "جمهورية أفريقيا الوسطى",
+      "index" : "CF",
+      "areaCode" : "+236"
+    },
+    {
+      "name" : "جزر توركس وكايكوس",
+      "index" : "TC",
+      "areaCode" : "+1649"
+    },
+    {
+      "name" : "تشاد",
+      "index" : "TD",
+      "areaCode" : "+235"
+    },
+    {
+      "name" : "الكونغو - برازافيل",
+      "index" : "CG",
+      "areaCode" : "+242"
+    },
+    {
+      "name" : "النرويج",
+      "index" : "NO",
+      "areaCode" : "+47"
+    },
+    {
+      "name" : "سويسرا",
+      "index" : "CH",
+      "areaCode" : "+41"
+    },
+    {
+      "name" : "نيبال",
+      "index" : "NP",
+      "areaCode" : "+977"
+    },
+    {
+      "name" : "ساحل العاج",
+      "index" : "CI",
+      "areaCode" : "+225"
+    },
+    {
+      "name" : "توغو",
+      "index" : "TG",
+      "areaCode" : "+228"
+    },
+    {
+      "name" : "الكويت",
+      "index" : "KW",
+      "areaCode" : "+965"
+    },
+    {
+      "name" : "ناورو",
+      "index" : "NR",
+      "areaCode" : "+674"
+    },
+    {
+      "name" : "جزر كوك",
+      "index" : "CK",
+      "areaCode" : "+682"
+    },
+    {
+      "name" : "تايلاند",
+      "index" : "TH",
+      "areaCode" : "+66"
+    },
+    {
+      "name" : "تشيلي",
+      "index" : "CL",
+      "areaCode" : "+56"
+    },
+    {
+      "name" : "جزر كايمان",
+      "index" : "KY",
+      "areaCode" : "+1345"
+    },
+    {
+      "name" : "الكاميرون",
+      "index" : "CM",
+      "areaCode" : "+237"
+    },
+    {
+      "name" : "طاجيكستان",
+      "index" : "TJ",
+      "areaCode" : "+992"
+    },
+    {
+      "name" : "كازاخستان",
+      "index" : "KZ",
+      "areaCode" : "+7"
+    },
+    {
+      "name" : "بر الصين الرئيسي",
+      "index" : "CN",
+      "areaCode" : "+86"
+    },
+    {
+      "name" : "فنلندا",
+      "index" : "FI",
+      "areaCode" : "+358"
+    },
+    {
+      "name" : "إندونيسيا",
+      "index" : "ID",
+      "areaCode" : "+62"
+    },
+    {
+      "name" : "جنوب أفريقيا",
+      "index" : "ZA",
+      "areaCode" : "+27"
+    },
+    {
+      "name" : "تيمور - ليشتي",
+      "index" : "TL",
+      "areaCode" : "+670"
+    },
+    {
+      "name" : "كولومبيا",
+      "index" : "CO",
+      "areaCode" : "+57"
+    },
+    {
+      "name" : "فيجي",
+      "index" : "FJ",
+      "areaCode" : "+679"
+    },
+    {
+      "name" : "أيرلندا",
+      "index" : "IE",
+      "areaCode" : "+353"
+    },
+    {
+      "name" : "تركمانستان",
+      "index" : "TM",
+      "areaCode" : "+993"
+    },
+    {
+      "name" : "لاوس",
+      "index" : "LA",
+      "areaCode" : "+856"
+    },
+    {
+      "name" : "تونس",
+      "index" : "TN",
+      "areaCode" : "+216"
+    },
+    {
+      "name" : "لبنان",
+      "index" : "LB",
+      "areaCode" : "+961"
+    },
+    {
+      "name" : "تونغا",
+      "index" : "TO",
+      "areaCode" : "+676"
+    },
+    {
+      "name" : "كوستاريكا",
+      "index" : "CR",
+      "areaCode" : "+506"
+    },
+    {
+      "name" : "سانت لوسيا",
+      "index" : "LC",
+      "areaCode" : "+1758"
+    },
+    {
+      "name" : "نيوزيلندا",
+      "index" : "NZ",
+      "areaCode" : "+64"
+    },
+    {
+      "name" : "جزر فارو",
+      "index" : "FO",
+      "areaCode" : "+298"
+    },
+    {
+      "name" : "تركيا",
+      "index" : "TR",
+      "areaCode" : "+90"
+    },
+    {
+      "name" : "كوبا",
+      "index" : "CU",
+      "areaCode" : "+53"
+    },
+    {
+      "name" : "الرأس الأخضر",
+      "index" : "CV",
+      "areaCode" : "+238"
+    },
+    {
+      "name" : "إسرائيل",
+      "index" : "IL",
+      "areaCode" : "+972"
+    },
+    {
+      "name" : "ترينيداد وتوباغو",
+      "index" : "TT",
+      "areaCode" : "+1868"
+    },
+    {
+      "name" : "كوراساو",
+      "index" : "CW",
+      "areaCode" : "+599"
+    },
+    {
+      "name" : "فرنسا",
+      "index" : "FR",
+      "areaCode" : "+33"
+    },
+    {
+      "name" : "الهند",
+      "index" : "IN",
+      "areaCode" : "+91"
+    },
+    {
+      "name" : "ليختنشتاين",
+      "index" : "LI",
+      "areaCode" : "+423"
+    },
+    {
+      "name" : "قبرص",
+      "index" : "CY",
+      "areaCode" : "+357"
+    },
+    {
+      "name" : "جزيرة أسينشيون",
+      "index" : "AC",
+      "areaCode" : "+247"
+    },
+    {
+      "name" : "تايوان",
+      "index" : "TW",
+      "areaCode" : "+886"
+    },
+    {
+      "name" : "سريلانكا",
+      "index" : "LK",
+      "areaCode" : "+94"
+    },
+    {
+      "name" : "التشيك",
+      "index" : "CZ",
+      "areaCode" : "+420"
+    },
+    {
+      "name" : "أندورا",
+      "index" : "AD",
+      "areaCode" : "+376"
+    },
+    {
+      "name" : "زامبيا",
+      "index" : "ZM",
+      "areaCode" : "+260"
+    },
+    {
+      "name" : "ساموا",
+      "index" : "WS",
+      "areaCode" : "+685"
+    },
+    {
+      "name" : "العراق",
+      "index" : "IQ",
+      "areaCode" : "+964"
+    },
+    {
+      "name" : "الإمارات العربية المتحدة",
+      "index" : "AE",
+      "areaCode" : "+971"
+    },
+    {
+      "name" : "إيران",
+      "index" : "IR",
+      "areaCode" : "+98"
+    },
+    {
+      "name" : "أفغانستان",
+      "index" : "AF",
+      "areaCode" : "+93"
+    },
+    {
+      "name" : "تنزانيا",
+      "index" : "TZ",
+      "areaCode" : "+255"
+    },
+    {
+      "name" : "آيسلندا",
+      "index" : "IS",
+      "areaCode" : "+354"
+    },
+    {
+      "name" : "أنتيغوا وبربودا",
+      "index" : "AG",
+      "areaCode" : "+1268"
+    },
+    {
+      "name" : "إيطاليا",
+      "index" : "IT",
+      "areaCode" : "+39"
+    },
+    {
+      "name" : "روينيون",
+      "index" : "RE",
+      "areaCode" : "+262"
+    },
+    {
+      "name" : "أوكرانيا",
+      "index" : "UA",
+      "areaCode" : "+380"
+    },
+    {
+      "name" : "أنغويلا",
+      "index" : "AI",
+      "areaCode" : "+1264"
+    },
+    {
+      "name" : "ألمانيا",
+      "index" : "DE",
+      "areaCode" : "+49"
+    },
+    {
+      "name" : "ليبيريا",
+      "index" : "LR",
+      "areaCode" : "+231"
+    },
+    {
+      "name" : "الغابون",
+      "index" : "GA",
+      "areaCode" : "+241"
+    },
+    {
+      "name" : "عُمان",
+      "index" : "OM",
+      "areaCode" : "+968"
+    },
+    {
+      "name" : "ليسوتو",
+      "index" : "LS",
+      "areaCode" : "+266"
+    },
+    {
+      "name" : "المملكة المتحدة",
+      "index" : "GB",
+      "areaCode" : "+44"
+    },
+    {
+      "name" : "ألبانيا",
+      "index" : "AL",
+      "areaCode" : "+355"
+    },
+    {
+      "name" : "ليتوانيا",
+      "index" : "LT",
+      "areaCode" : "+370"
+    },
+    {
+      "name" : "أرمينيا",
+      "index" : "AM",
+      "areaCode" : "+374"
+    },
+    {
+      "name" : "زيمبابوي",
+      "index" : "ZW",
+      "areaCode" : "+263"
+    },
+    {
+      "name" : "لوكسمبورغ",
+      "index" : "LU",
+      "areaCode" : "+352"
+    },
+    {
+      "name" : "غرينادا",
+      "index" : "GD",
+      "areaCode" : "+1473"
+    },
+    {
+      "name" : "لاتفيا",
+      "index" : "LV",
+      "areaCode" : "+371"
+    },
+    {
+      "name" : "جيبوتي",
+      "index" : "DJ",
+      "areaCode" : "+253"
+    },
+    {
+      "name" : "جورجيا",
+      "index" : "GE",
+      "areaCode" : "+995"
+    },
+    {
+      "name" : "أنغولا",
+      "index" : "AO",
+      "areaCode" : "+244"
+    },
+    {
+      "name" : "أوغندا",
+      "index" : "UG",
+      "areaCode" : "+256"
+    },
+    {
+      "name" : "الدانمرك",
+      "index" : "DK",
+      "areaCode" : "+45"
+    },
+    {
+      "name" : "غويانا الفرنسية",
+      "index" : "GF",
+      "areaCode" : "+594"
+    },
+    {
+      "name" : "ليبيا",
+      "index" : "LY",
+      "areaCode" : "+218"
+    },
+    {
+      "name" : "دومينيكا",
+      "index" : "DM",
+      "areaCode" : "+1767"
+    },
+    {
+      "name" : "غانا",
+      "index" : "GH",
+      "areaCode" : "+233"
+    },
+    {
+      "name" : "الأرجنتين",
+      "index" : "AR",
+      "areaCode" : "+54"
+    },
+    {
+      "name" : "رومانيا",
+      "index" : "RO",
+      "areaCode" : "+40"
+    },
+    {
+      "name" : "جبل طارق",
+      "index" : "GI",
+      "areaCode" : "+350"
+    },
+    {
+      "name" : "ساموا الأمريكية",
+      "index" : "AS",
+      "areaCode" : "+1684"
+    },
+    {
+      "name" : "جمهورية الدومينيكان",
+      "index" : "DO",
+      "areaCode" : "+1809"
+    },
+    {
+      "name" : "النمسا",
+      "index" : "AT",
+      "areaCode" : "+43"
+    },
+    {
+      "name" : "أستراليا",
+      "index" : "AU",
+      "areaCode" : "+61"
+    },
+    {
+      "name" : "المغرب",
+      "index" : "MA",
+      "areaCode" : "+212"
+    },
+    {
+      "name" : "صربيا",
+      "index" : "RS",
+      "areaCode" : "+381"
+    },
+    {
+      "name" : "غرينلاند",
+      "index" : "GL",
+      "areaCode" : "+299"
+    },
+    {
+      "name" : "غامبيا",
+      "index" : "GM",
+      "areaCode" : "+220"
+    },
+    {
+      "name" : "أروبا",
+      "index" : "AW",
+      "areaCode" : "+297"
+    },
+    {
+      "name" : "موناكو",
+      "index" : "MC",
+      "areaCode" : "+377"
+    },
+    {
+      "name" : "روسيا",
+      "index" : "RU",
+      "areaCode" : "+7"
+    },
+    {
+      "name" : "مولدوفا",
+      "index" : "MD",
+      "areaCode" : "+373"
+    },
+    {
+      "name" : "غينيا",
+      "index" : "GN",
+      "areaCode" : "+224"
+    },
+    {
+      "name" : "الجبل الأسود",
+      "index" : "ME",
+      "areaCode" : "+382"
+    },
+    {
+      "name" : "رواندا",
+      "index" : "RW",
+      "areaCode" : "+250"
+    },
+    {
+      "name" : "أذربيجان",
+      "index" : "AZ",
+      "areaCode" : "+994"
+    },
+    {
+      "name" : "بنما",
+      "index" : "PA",
+      "areaCode" : "+507"
+    },
+    {
+      "name" : "غوادلوب",
+      "index" : "GP",
+      "areaCode" : "+590"
+    },
+    {
+      "name" : "الولايات المتحدة",
+      "index" : "US",
+      "areaCode" : "+1"
+    },
+    {
+      "name" : "مدغشقر",
+      "index" : "MG",
+      "areaCode" : "+261"
+    },
+    {
+      "name" : "غينيا الاستوائية",
+      "index" : "GQ",
+      "areaCode" : "+240"
+    },
+    {
+      "name" : "اليونان",
+      "index" : "GR",
+      "areaCode" : "+30"
+    },
+    {
+      "name" : "البوسنة والهرسك",
+      "index" : "BA",
+      "areaCode" : "+387"
+    },
+    {
+      "name" : "جامايكا",
+      "index" : "JM",
+      "areaCode" : "+1876"
+    },
+    {
+      "name" : "بربادوس",
+      "index" : "BB",
+      "areaCode" : "+1246"
+    },
+    {
+      "name" : "بيرو",
+      "index" : "PE",
+      "areaCode" : "+51"
+    },
+    {
+      "name" : "غواتيمالا",
+      "index" : "GT",
+      "areaCode" : "+502"
+    },
+    {
+      "name" : "الأردن",
+      "index" : "JO",
+      "areaCode" : "+962"
+    },
+    {
+      "name" : "الجزائر",
+      "index" : "DZ",
+      "areaCode" : "+213"
+    },
+    {
+      "name" : "غوام",
+      "index" : "GU",
+      "areaCode" : "+1671"
+    },
+    {
+      "name" : "بنغلاديش",
+      "index" : "BD",
+      "areaCode" : "+880"
+    },
+    {
+      "name" : "اليابان",
+      "index" : "JP",
+      "areaCode" : "+81"
+    },
+    {
+      "name" : "بولينيزيا الفرنسية",
+      "index" : "PF",
+      "areaCode" : "+689"
+    },
+    {
+      "name" : "مالي",
+      "index" : "ML",
+      "areaCode" : "+223"
+    },
+    {
+      "name" : "بلجيكا",
+      "index" : "BE",
+      "areaCode" : "+32"
+    },
+    {
+      "name" : "بابوا غينيا الجديدة",
+      "index" : "PG",
+      "areaCode" : "+675"
+    },
+    {
+      "name" : "المملكة العربية السعودية",
+      "index" : "SA",
+      "areaCode" : "+966"
+    },
+    {
+      "name" : "جزر سليمان",
+      "index" : "SB",
+      "areaCode" : "+677"
+    },
+    {
+      "name" : "ميانمار (بورما)",
+      "index" : "MM",
+      "areaCode" : "+95"
+    },
+    {
+      "name" : "غينيا بيساو",
+      "index" : "GW",
+      "areaCode" : "+245"
+    },
+    {
+      "name" : "بوركينا فاسو",
+      "index" : "BF",
+      "areaCode" : "+226"
+    },
+    {
+      "name" : "الفلبين",
+      "index" : "PH",
+      "areaCode" : "+63"
+    },
+    {
+      "name" : "سيشل",
+      "index" : "SC",
+      "areaCode" : "+248"
+    },
+    {
+      "name" : "منغوليا",
+      "index" : "MN",
+      "areaCode" : "+976"
+    },
+    {
+      "name" : "بلغاريا",
+      "index" : "BG",
+      "areaCode" : "+359"
+    },
+    {
+      "name" : "السودان",
+      "index" : "SD",
+      "areaCode" : "+249"
+    },
+    {
+      "name" : "أورغواي",
+      "index" : "UY",
+      "areaCode" : "+598"
+    },
+    {
+      "name" : "مقدونيا الشمالية",
+      "index" : "MKD",
+      "areaCode" : "+389"
+    },
+    {
+      "name" : "ماكاو",
+      "index" : "MO",
+      "areaCode" : "+853"
+    },
+    {
+      "name" : "الإكوادور",
+      "index" : "EC",
+      "areaCode" : "+593"
+    },
+    {
+      "name" : "غيانا",
+      "index" : "GY",
+      "areaCode" : "+592"
+    },
+    {
+      "name" : "البحرين",
+      "index" : "BH",
+      "areaCode" : "+973"
+    },
+    {
+      "name" : "السويد",
+      "index" : "SE",
+      "areaCode" : "+46"
+    },
+    {
+      "name" : "جزر ماريانا الشمالية",
+      "index" : "MP",
+      "areaCode" : "+1670"
+    },
+    {
+      "name" : "بوروندي",
+      "index" : "BI",
+      "areaCode" : "+257"
+    },
+    {
+      "name" : "باكستان",
+      "index" : "PK",
+      "areaCode" : "+92"
+    },
+    {
+      "name" : "أوزبكستان",
+      "index" : "UZ",
+      "areaCode" : "+998"
+    },
+    {
+      "name" : "جزر المارتينيك",
+      "index" : "MQ",
+      "areaCode" : "+596"
+    },
+    {
+      "name" : "إستونيا",
+      "index" : "EE",
+      "areaCode" : "+372"
+    },
+    {
+      "name" : "بنين",
+      "index" : "BJ",
+      "areaCode" : "+229"
+    },
+    {
+      "name" : "بولندا",
+      "index" : "PL",
+      "areaCode" : "+48"
+    },
+    {
+      "name" : "سنغافورة",
+      "index" : "SG",
+      "areaCode" : "+65"
+    },
+    {
+      "name" : "موريتانيا",
+      "index" : "MR",
+      "areaCode" : "+222"
+    },
+    {
+      "name" : "سان بيير ومكويلون",
+      "index" : "PM",
+      "areaCode" : "+508"
+    },
+    {
+      "name" : "سانت فنسنت وجزر غرينادين",
+      "index" : "VC",
+      "areaCode" : "+1784"
+    },
+    {
+      "name" : "مونتسرات",
+      "index" : "MS",
+      "areaCode" : "+1664"
+    },
+    {
+      "name" : "مصر",
+      "index" : "EG",
+      "areaCode" : "+20"
+    },
+    {
+      "name" : "سان بارتليمي",
+      "index" : "BL",
+      "areaCode" : "+970"
+    },
+    {
+      "name" : "سلوفينيا",
+      "index" : "SI",
+      "areaCode" : "+386"
+    },
+    {
+      "name" : "مالطا",
+      "index" : "MT",
+      "areaCode" : "+356"
+    },
+    {
+      "name" : "برمودا",
+      "index" : "BM",
+      "areaCode" : "+1441"
+    },
+    {
+      "name" : "فنزويلا",
+      "index" : "VE",
+      "areaCode" : "+58"
+    },
+    {
+      "name" : "موريشيوس",
+      "index" : "MU",
+      "areaCode" : "+230"
+    },
+    {
+      "name" : "بروناي",
+      "index" : "BN",
+      "areaCode" : "+673"
+    },
+    {
+      "name" : "سلوفاكيا",
+      "index" : "SK",
+      "areaCode" : "+421"
+    },
+    {
+      "name" : "جزر المالديف",
+      "index" : "MV",
+      "areaCode" : "+960"
+    },
+    {
+      "name" : "بوليفيا",
+      "index" : "BO",
+      "areaCode" : "+591"
+    },
+    {
+      "name" : "سيراليون",
+      "index" : "SL",
+      "areaCode" : "+232"
+    },
+    {
+      "name" : "جزر فيرجن البريطانية",
+      "index" : "VG",
+      "areaCode" : "+1340"
+    },
+    {
+      "name" : "ملاوي",
+      "index" : "MW",
+      "areaCode" : "+265"
+    },
+    {
+      "name" : "بورتوريكو",
+      "index" : "PR",
+      "areaCode" : "+1787"
+    }
+  ]
+}
